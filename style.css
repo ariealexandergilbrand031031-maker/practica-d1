@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(44, 18, 69);
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: aliceblue;
+}
+
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30vh; 
+    background-color: rgb(94, 18, 129);
+}
+
+.caja {
+  background-color: rgb(195, 195, 195);
+  margin: 10px;
+  padding: 20px;
+  border: 1px solid blue;
+  row-gap: 80px;
+  
+}
+.contenedor {
+  display: flex;
+  align-items: center; 
+  gap: 20px;
+}
+.caja img {
+    width: 220px;
+    height: 220px;
+}
+header {
+  background: #020d17da;
+  color: white;
+    display: flex;
+    align-items: center;
+  padding: 20px;
+  justify-content: center;
+
+}
+
+
+
